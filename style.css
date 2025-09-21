@@ -1,0 +1,64 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+.container{
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 16px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+h1{
+    margin: 0 0 12px;
+}
+#search{
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+.article{
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+.article img{
+    width: 140px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.article .right{
+    flex: 1;
+}
+.article a {
+    color: #0b63d6;
+    text-decoration: none;
+    font-weight: 600px;
+}
+.article p{
+    margin: 6px 0;
+    color: #444;
+}
+.meta{
+    color: #666;
+    margin-bottom: 8px;
+}
+.pagination{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 12px;
+}
+button[disabled] {
+    opacity: 0.5;
+    pointer-events: none;
+}
+small{
+    color: #777;
+}

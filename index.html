@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News App (ES6)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>News App</h1>
+        <input id="search" placeholder="search news (e.g. technology, cricket)" />
+        <div id="meta" class="meta"></div>
+        <div id="news-container">
+            <article class="article">
+    <img src="https://picsum.photos/200/300" alt="">
+    <div class="right">
+      <a href="https://example.com" target="_blank" rel="noreferrer">
+        This is a news title
+      </a>
+      <p>This is a description of the news article...</p>
+      <small>BBC News • 18 Sep 2025</small>
+    </div>
+  </article>
+
+  <article class="article">
+    <img src="https://picsum.photos/id/237/200/300" alt="">
+    <div class="right">
+      <a href="#">Another news headline</a>
+      <p>Another description...</p>
+      <small>CNN • 18 Sep 2025</small>
+    </div>
+  </article>
+        </div>
+        <div id="pagination" class="pagination"></div>
+    </div>
+    <script type="module" src="script.js"></script>
+    
+</body>
+</html>
